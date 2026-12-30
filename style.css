@@ -1555,3 +1555,17 @@ footer {
 
 }
 
+/* Contact form status */
+
+.form-status {
+    margin-top: 15px;
+    color: #aaa;
+}
+
+.form-status.success {
+    color: #8fd19e;
+}
+
+.form-status.error {
+    color: #ff9a9a;
+}

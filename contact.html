@@ -108,7 +108,13 @@
 
                  <p class="contact-small-text form-title">SEND A MESSAGE</p>
 
-                <form class="contact-form">
+                <form class="contact-form" action="https://api.web3forms.com/submit" method="POST">
+
+                    <input type="hidden" name="access_key" value="563ffe2e-e48b-470d-9ac3-d442cb9e4fef">
+                    <input type="hidden" name="from_name" value="Portfolio Website">
+
+                    <!-- Spam trap: hidden from people, often ticked by bots -->
+                    <input type="checkbox" name="botcheck" style="display: none;" tabindex="-1" autocomplete="off">
 
                     <div class="form-group">
 
@@ -168,7 +174,8 @@
                         Send Message
                     </button>
 
-    
+                    <p class="form-status" role="status"></p>
+
                 </form>
             
             </div>
