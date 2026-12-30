@@ -71,7 +71,7 @@ width: 100%;
 section {
     max-width: 1200px;
     margin: 0 auto;
-    padding: 100px 40px;
+    padding: 70px 40px;
 }
 
 .section-heading {
@@ -217,7 +217,7 @@ section {
     align-items: center;
     justify-content: center;
 
-    color: #666;
+    color: #929292;
     margin-bottom: 25px;
     transition: 0.3s;
 }
@@ -228,7 +228,7 @@ section {
 }
 
 .project-number {
-    color: #666;
+    color: #929292;
     font-size: 12px;
     margin-bottom: 8px;
 }
@@ -350,7 +350,7 @@ footer {
 }
 
 .footer-content p {
-    color: #777;
+    color: #999999;
     font-size: 13px;
 }
 
@@ -406,7 +406,7 @@ footer {
 --------------------------*/
 
 .about-hero {
-    min-height: 60vh;
+    min-height: 45vh;
     display: flex;
     flex-direction: column;
     justify-content: flex-end;
@@ -429,7 +429,7 @@ footer {
 }
 
 .about-label p {
-    color: #777;
+    color: #999999;
     font-size: 12px;
     letter-spacing: 2px;
 }
@@ -482,7 +482,7 @@ footer {
 }
 
 .page-next p {
-    color: #777;
+    color: #999999;
     margin-bottom: 15px;
 }
 
@@ -502,7 +502,7 @@ footer {
 ------------------------*/
 
 .projects-hero {
-    min-height: 65vh;
+    min-height: 45vh;
 
     display: flex;
     flex-direction: column;
@@ -510,7 +510,7 @@ footer {
 }
 
 .projects-small-text {
-    color: #777;
+    color: #999999;
     font-size: 13px;
     letter-spacing: 3px;
     margin-bottom: 20px;
@@ -543,7 +543,7 @@ footer {
 .projects-page-grid {
     display: flex;
     flex-direction: column;
-    gap: 100px;
+    gap: 60px;
 }
 
 
@@ -556,7 +556,7 @@ footer {
 
     align-items: center;
 
-    padding-bottom: 100px;
+    padding-bottom: 60px;
 
     border-bottom: 1px solid #242424;
 }
@@ -577,7 +577,7 @@ footer {
     justify-content: center;
     align-items: center;
 
-    color: #666;
+    color: #929292;
     font-size: 16px;
 
     transition: 0.3s;
@@ -595,7 +595,7 @@ footer {
 }
 
 .project-number {
-    color: #666;
+    color: #929292;
     font-size: 13px;
     margin-bottom: 20px;
 }
@@ -684,7 +684,7 @@ footer {
 }
 
 .projects-next p {
-    color: #777;
+    color: #999999;
     margin-bottom: 15px;
 }
 
@@ -721,7 +721,7 @@ footer {
 }
 
 .contact-small-text {
-    color: #777;
+    color: #999999;
     font-size: 13px;
     letter-spacing: 3px;
     margin-bottom: 20px;
@@ -756,7 +756,7 @@ footer {
 }
 
 .contact-info-item p {
-    color: #777;
+    color: #999999;
     font-size: 12px;
     text-transform: uppercase;
     letter-spacing: 2px;
@@ -780,7 +780,7 @@ footer {
 }
 
 .form-title {
-    color: #777;
+    color: #999999;
     font-size: 13px;
     letter-spacing: 3px;
     margin-bottom: 30px;
@@ -835,7 +835,7 @@ footer {
 
 .form-group input::placeholder,
 .form-group textarea::placeholder {
-    color: #666;
+    color: #929292;
 }
 
 /*Send Button*/
@@ -870,7 +870,7 @@ footer {
 --------------------------------*/
 
 .explore-hero {
-    min-height: 65vh;
+    min-height: 45vh;
 
     display: flex;
     flex-direction: column;
@@ -878,7 +878,7 @@ footer {
 }
 
 .explore-small-text {
-    color: #777;
+    color: #999999;
     font-size: 13px;
     letter-spacing: 3px;
     margin-bottom: 20px;
@@ -914,7 +914,7 @@ footer {
 }
 
 .explore-section-title p {
-    color: #777;
+    color: #999999;
     font-size: 12px;
     letter-spacing: 2px;
     margin-bottom: 15px;
@@ -985,7 +985,7 @@ footer {
 }
 
 .education-year p {
-    color: #777;
+    color: #999999;
     font-size: 14px;
 }
 
@@ -1030,7 +1030,7 @@ footer {
 }
 
 .cv-small-text {
-    color: #777;
+    color: #999999;
     font-size: 12px;
     letter-spacing: 2px;
     margin-bottom: 15px;
@@ -1076,7 +1076,7 @@ footer {
 }
 
 .explore-next p {
-    color: #777;
+    color: #999999;
     margin-bottom: 15px;
 }
 
@@ -1100,7 +1100,7 @@ footer {
 @media (max-width: 850px) {
 
     section {
-        padding: 80px 20px;
+        padding: 60px 20px;
     }
     /*Hero section*/
     /* Home Hero */
@@ -1206,7 +1206,7 @@ footer {
     ------------------- */
 
     section {
-        padding: 70px 20px;
+        padding: 50px 20px;
     }
 
 
@@ -1568,4 +1568,38 @@ footer {
 
 .form-status.error {
     color: #ff9a9a;
+}
+
+/* Compact menu icon that turns into an X when open */
+
+.menu-toggle {
+    width: 40px;
+    height: 40px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+.menu-toggle span {
+    width: 22px;
+    margin-bottom: 0;
+}
+
+.menu-toggle[aria-expanded="true"] span:nth-child(1) {
+    transform: translateY(7px) rotate(45deg);
+}
+
+.menu-toggle[aria-expanded="true"] span:nth-child(2) {
+    opacity: 0;
+}
+
+.menu-toggle[aria-expanded="true"] span:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg);
+}
+
+@media (max-width: 700px) {
+    .menu-toggle {
+        display: flex;
+    }
 }

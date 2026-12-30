@@ -1,15 +1,30 @@
 const menuButton = document.querySelector(".menu-toggle");
 const navLinks = document.querySelector(".nav-links");
 
+function setMenu(open) {
+
+    navLinks.classList.toggle("open", open);
+
+    menuButton.setAttribute("aria-expanded", open);
+    menuButton.setAttribute("aria-label", open ? "Close navigation menu" : "Open navigation menu");
+
+}
+
 menuButton.addEventListener("click", function () {
 
-    navLinks.classList.toggle("open");
-
-    const menuIsOpen = navLinks.classList.contains("open");
-
-    menuButton.setAttribute("aria-expanded", menuIsOpen);
+    setMenu(!navLinks.classList.contains("open"));
 
 });
+
+document.addEventListener("keydown", function (event) {
+
+    if (event.key === "Escape" && navLinks.classList.contains("open")) {
+        setMenu(false);
+        menuButton.focus();
+    }
+
+});
+
 
 // Contact form (only on contact.html)
 const contactForm = document.querySelector(".contact-form");
