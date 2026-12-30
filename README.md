@@ -25,4 +25,4 @@ Then open http://localhost:8000
 
 ## Editing
 
-The header and footer are repeated in each HTML page, so apply changes to all of them.
+The header and footer are repeated in each HTML page, so changes to all of them are to be applied.
